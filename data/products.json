@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "sku": "KB-1001",
+    "name": "Auriculares Inalambricos Nova",
+    "category": "audio",
+    "description_short": "Auriculares bluetooth con cancelacion de ruido basica",
+    "price": 89.9,
+    "currency": "USD",
+    "stock": 42,
+    "active": true
+  },
+  {
+    "id": 2,
+    "sku": "KB-1002",
+    "name": "Parlante Portatil BeatGo",
+    "category": "audio",
+    "description_short": "Parlante compacto resistente a salpicaduras",
+    "price": 64.5,
+    "currency": "USD",
+    "stock": 30,
+    "active": true
+  },
+  {
+    "id": 3,
+    "sku": "KB-1003",
+    "name": "Mouse Ergonomico Orbit",
+    "category": "perifericos",
+    "description_short": "Mouse inalambrico con perfil ergonomico",
+    "price": 29,
+    "currency": "USD",
+    "stock": 55,
+    "active": true
+  },
+  {
+    "id": 4,
+    "sku": "KB-1004",
+    "name": "Teclado Mecanico Pulse 87",
+    "category": "perifericos",
+    "description_short": "Teclado tenkeyless con switches tactiles",
+    "price": 74,
+    "currency": "USD",
+    "stock": 21,
+    "active": true
+  },
+  {
+    "id": 5,
+    "sku": "KB-1005",
+    "name": "Monitor 24 IPS ClearView",
+    "category": "monitores",
+    "description_short": "Monitor Full HD de 24 pulgadas con panel IPS",
+    "price": 149,
+    "currency": "USD",
+    "stock": 18,
+    "active": true
+  },
+  {
+    "id": 6,
+    "sku": "KB-1006",
+    "name": "Monitor 27 QHD Horizon",
+    "category": "monitores",
+    "description_short": "Monitor 27 pulgadas QHD con 75Hz",
+    "price": 229,
+    "currency": "USD",
+    "stock": 12,
+    "active": true
+  },
+  {
+    "id": 7,
+    "sku": "KB-1007",
+    "name": "Webcam Full HD FocusCam",
+    "category": "video",
+    "description_short": "Webcam 1080p con microfono dual",
+    "price": 52,
+    "currency": "USD",
+    "stock": 39,
+    "active": true
+  },
+  {
+    "id": 8,
+    "sku": "KB-1008",
+    "name": "Microfono USB PodOne",
+    "category": "audio",
+    "description_short": "Microfono condensador USB para streaming",
+    "price": 79,
+    "currency": "USD",
+    "stock": 26,
+    "active": true
+  },
+  {
+    "id": 9,
+    "sku": "KB-1009",
+    "name": "Notebook Stand Flex",
+    "category": "accesorios",
+    "description_short": "Soporte de aluminio ajustable para notebook",
+    "price": 33.9,
+    "currency": "USD",
+    "stock": 70,
+    "active": true
+  },
+  {
+    "id": 10,
+    "sku": "KB-1010",
+    "name": "Hub USB-C 7 en 1 DockMini",
+    "category": "accesorios",
+    "description_short": "Hub multipuerto con HDMI y lector SD",
+    "price": 48,
+    "currency": "USD",
+    "stock": 34,
+    "active": true
+  },
+  {
+    "id": 11,
+    "sku": "KB-1011",
+    "name": "Disco SSD Externo 1TB Swift",
+    "category": "almacenamiento",
+    "description_short": "Unidad externa USB 3.2 de alta velocidad",
+    "price": 119,
+    "currency": "USD",
+    "stock": 19,
+    "active": true
+  },
+  {
+    "id": 12,
+    "sku": "KB-1012",
+    "name": "Disco SSD Interno 500GB Core",
+    "category": "almacenamiento",
+    "description_short": "SSD SATA para upgrade de notebooks",
+    "price": 54,
+    "currency": "USD",
+    "stock": 40,
+    "active": true
+  },
+  {
+    "id": 13,
+    "sku": "KB-1013",
+    "name": "Router WiFi 6 AirLink",
+    "category": "redes",
+    "description_short": "Router dual band con cobertura para hogar",
+    "price": 99,
+    "currency": "USD",
+    "stock": 16,
+    "active": true
+  },
+  {
+    "id": 14,
+    "sku": "KB-1014",
+    "name": "Repeater WiFi SignalUp",
+    "category": "redes",
+    "description_short": "Extensor de senal con configuracion rapida",
+    "price": 37,
+    "currency": "USD",
+    "stock": 28,
+    "active": true
+  },
+  {
+    "id": 15,
+    "sku": "KB-1015",
+    "name": "Smartwatch Tempo Fit",
+    "category": "wearables",
+    "description_short": "Reloj inteligente con monitoreo de actividad",
+    "price": 129,
+    "currency": "USD",
+    "stock": 24,
+    "active": true
+  },
+  {
+    "id": 16,
+    "sku": "KB-1016",
+    "name": "Pulsera SmartBand Lite",
+    "category": "wearables",
+    "description_short": "Pulsera liviana con sensor de sueno y pasos",
+    "price": 45,
+    "currency": "USD",
+    "stock": 47,
+    "active": true
+  },
+  {
+    "id": 17,
+    "sku": "KB-1017",
+    "name": "Cargador GaN 65W PowerCube",
+    "category": "energia",
+    "description_short": "Cargador rapido dual USB-C para notebook y celular",
+    "price": 42,
+    "currency": "USD",
+    "stock": 61,
+    "active": true
+  },
+  {
+    "id": 18,
+    "sku": "KB-1018",
+    "name": "Power Bank 20000 HyperCharge",
+    "category": "energia",
+    "description_short": "Bateria externa con carga rapida 22.5W",
+    "price": 58,
+    "currency": "USD",
+    "stock": 33,
+    "active": true
+  },
+  {
+    "id": 19,
+    "sku": "KB-1019",
+    "name": "Silla Oficina ErgoMesh",
+    "category": "office",
+    "description_short": "Silla ergonomica con soporte lumbar ajustable",
+    "price": 189,
+    "currency": "USD",
+    "stock": 9,
+    "active": true
+  },
+  {
+    "id": 20,
+    "sku": "KB-1020",
+    "name": "Lampara LED DeskGlow",
+    "category": "office",
+    "description_short": "Lampara de escritorio con brillo regulable",
+    "price": 31,
+    "currency": "USD",
+    "stock": 44,
+    "active": true
+  }
+]
